@@ -37,6 +37,14 @@
 
 export const notices = [
    {
+        src: "inform27.webp",
+        thumb: "inform27.webp",
+        title: "马来西亚政府机构MARA访问团来访",
+        date: "2026-11-24",
+        tag: "信息公告",
+        tagClass: "tag-gold"
+   },
+   {
         src: "inform26.webp",
         thumb: "inform26.webp",
         title: "外国人非法摩托车配送外卖强制出境事实核查",
