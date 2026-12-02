@@ -41,8 +41,16 @@ export const notices = [
         thumb: "inform27.webp",
         title: "马来西亚政府机构MARA访问团来访",
         date: "2026-11-24",
-        tag: "信息公告",
-        tagClass: "tag-gold"
+        tag: "校内新闻",
+        tagClass: "tag-blue"
+   },
+   {
+        src: "inform28.webp",
+        thumb: "inform28.webp",
+        title: "越南军事技术大学教授研修团完成研修",
+        date: "2026-11-23",
+        tag: "校内新闻",
+        tagClass: "tag-blue"
    },
    {
         src: "inform26.webp",
