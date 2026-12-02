@@ -53,6 +53,14 @@ export const notices = [
         tagClass: "tag-blue"
    },
    {
+        src: "inform29.webp",
+        thumb: "inform29.webp",
+        title: "2026波音日举行",
+        date: "2026-11-20",
+        tag: "校内新闻",
+        tagClass: "tag-blue"
+   },
+   {
         src: "inform26.webp",
         thumb: "inform26.webp",
         title: "外国人非法摩托车配送外卖强制出境事实核查",
