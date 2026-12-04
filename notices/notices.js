@@ -38,7 +38,7 @@
 export const notices = [
    {
         src: "inform27.webp",
-        thumb: "inform27.png",
+        thumb: "inform27.webp",
         title: "马来西亚政府机构MARA访问团来访",
         date: "2026-11-24",
         tag: "校内新闻",
@@ -54,7 +54,7 @@ export const notices = [
    },
    {
         src: "inform29.webp",
-        thumb: "inform29.webp",
+        thumb: "inform29.png",
         title: "2026波音日举行",
         date: "2026-11-20",
         tag: "校内新闻",
