@@ -37,8 +37,8 @@
 
 export const notices = [
    {
-        src: "inform8.webp",
-        thumb: "inform28.webp",
+        src: "inform30.webp",
+        thumb: "inform30.webp",
         title: "打造先进集群无人机与水上无人机产业生态体系",
         date: "2026-12-10",
         tag: "校内新闻",
