@@ -37,6 +37,14 @@
 
 export const notices = [
    {
+        src: "inform8.webp",
+        thumb: "inform28.webp",
+        title: "打造先进集群无人机与水上无人机产业生态体系",
+        date: "2026-12-10",
+        tag: "校内新闻",
+        tagClass: "tag-blue"
+   },
+   {
         src: "inform27.webp",
         thumb: "inform27.webp",
         title: "马来西亚政府机构MARA访问团来访",
