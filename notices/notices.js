@@ -37,6 +37,14 @@
 
 export const notices = [
    {
+        src: "inform31.webp",
+        thumb: "inform31.webp",
+        title: ""K-国防航空航天研究所"正式揭牌",
+        date: "2026-12-10",
+        tag: "校内新闻",
+        tagClass: "tag-blue"
+   },
+   {
         src: "inform30.webp",
         thumb: "inform30.webp",
         title: "打造先进集群无人机与水上无人机产业生态体系",
